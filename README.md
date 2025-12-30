@@ -1,6 +1,6 @@
 # 👋 Hi, I'm Wai Lin Oo.
 
-🔒 Recent Bachelor of Cyber Security graduate from Macquarie University
+🔒 Recent Bachelor of Cyber Security graduate from Macquarie University, Sydney
 
 🚀 Passionate about network security, ethical hacking, vulnerability assessment, and incident response  
 
